@@ -75,5 +75,8 @@ print(engi[6][3:5])
 # téo ensinou o start stop tbm. ficou claro. engi[start:stop]
 # se ocultar o start, significa que quer iniciar do inicio da lista, se ocultar o stop, significa que vai ate o fim da lista.
 
+
+#ao contrario nn (entendi mt bem!)
 salarios =  engi[7]
 
+print(salarios[::-1])
