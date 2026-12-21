@@ -62,3 +62,18 @@ print(salario[qtd_salario - 1])
 
 print(engi[-1][-1]) # o -1 serve para acessar o ultimo itens da lista, -2 o antipenultimo, etc...
 
+
+# Para pegar os 4 primeiros elementos:
+
+print(engi[0:4])
+
+# acessar os 2 ultimos cargos
+
+print(engi[6][3:5])
+
+
+# téo ensinou o start stop tbm. ficou claro. engi[start:stop]
+# se ocultar o start, significa que quer iniciar do inicio da lista, se ocultar o stop, significa que vai ate o fim da lista.
+
+salarios =  engi[7]
+
