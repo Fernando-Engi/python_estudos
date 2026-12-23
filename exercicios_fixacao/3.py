@@ -8,17 +8,18 @@ while True:
 
     frase = input("Digite sua frase: ")
 
-    for i in frases:
-        if i == frase:
-            frases[frase] += 1
-
-        else:
-            frases[frase] = 1
-
     if frase == "":
-        break
+            break
+    
+    if frase not in frases:
+          frases[frase] = 1 #essa parte nn ta encaixando, essa exata linha nn sei pq eh assim. copiei do teo soh
 
-print(frases)
+    else:
+          frases[frase] += 1
+
+   
+for chave, valor in frases.items(): #nn entendi o pq do .items, me confundiu
+      print(f"A frase {chave} apareceu {valor} vezes")
 
 
 
